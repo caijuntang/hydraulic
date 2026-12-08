@@ -32,7 +32,7 @@ logs/
 *.swp
 *~
 *.map
-*.gz
+*.css.gz
 
 # 本地配置、密钥（按需保留）
 application-local.properties
