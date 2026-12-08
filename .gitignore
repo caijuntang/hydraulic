@@ -31,6 +31,8 @@ logs/
 *.tmp
 *.swp
 *~
+*.map
+*.gz
 
 # 本地配置、密钥（按需保留）
 application-local.properties
